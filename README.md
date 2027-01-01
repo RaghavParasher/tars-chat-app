@@ -6,7 +6,7 @@
 [![Clerk](https://img.shields.io/badge/Auth-Clerk-6C47FF?style=flat-square&logo=clerk)](https://clerk.com/)
 [![Tailwind CSS](https://img.shields.io/badge/Styles-Tailwind%20v4-38bdf8?style=flat-square&logo=tailwind-css)](https://tailwindcss.com/)
 
-A premium, high-fidelity real-time chat application built for the **Tars Full-Stack Developer Internship Challenge**. It supports instantaneous message sync, typing indicators, user presence, and an automatic welcome system that populates mock conversations on first login.
+A premium, high-fidelity real-time chat application supporting instantaneous message sync, typing indicators, user presence, and an automatic welcome system that populates mock conversations on first login.
 
 🌐 **Live Deployment**: [https://tars-chat-app-hrin.vercel.app/](https://tars-chat-app-hrin.vercel.app/)
 
